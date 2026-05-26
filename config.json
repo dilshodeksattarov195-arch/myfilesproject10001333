@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routerdarse",
+        "uuid": 12424893,
+        "checksum": "jb7bxd"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
